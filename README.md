@@ -31,14 +31,14 @@ Reference mRNA sequences were downloaded from NCBI (RefSeq) using the Entrez API
 ## Results
 
 ### Sequence identity heatmap
-![Heatmap](results/identity_heatmap.png)
+![Heatmap](data/results/identity_heatmap.png)
 
 ### Gene tree
-![Tree](results/hbb_tree.png)
+![Tree](data/results/hbb_tree.png)
 
 Human and chimpanzee were the most similar pair, and chicken was the most divergent sequence. Cow grouped near the primates.
 
-Exact values are in `results/identity_matrix.csv` and `results/basic_stats.csv`.
+Exact values are in `data/results/identity_matrix.csv` and `data/results/basic_stats.csv`.
 
 ## Limitations
 - Only one gene and five species were used.
